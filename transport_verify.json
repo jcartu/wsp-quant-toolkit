@@ -1,0 +1,222 @@
+{
+  "verified": true,
+  "checkpoint": "public_stock_qwen38:Qwen3.8-Flash-Next-LiL-CSF-QAD-dc5b8ab2",
+  "primary_mtp_shard": "model-00015-of-00021.safetensors",
+  "num_mtp_tensors": 29,
+  "hidden_dim": 2560,
+  "num_streams": 4,
+  "synthetic_subspace": {
+    "rank": 2,
+    "seed": 20261204,
+    "alpha_test": 1.75,
+    "orthonormality_err": 4.440892098500626e-16
+  },
+  "stream_gains": {
+    "cos_g_s_g_t": [
+      [
+        1.0,
+        0.7195584579125491,
+        0.9761604653277453,
+        0.9779284255576292
+      ],
+      [
+        0.7195584579125491,
+        1.0000000000000002,
+        0.75490253508474,
+        0.7035905007117743
+      ],
+      [
+        0.9761604653277453,
+        0.75490253508474,
+        1.0000000000000002,
+        0.9769871743836009
+      ],
+      [
+        0.9779284255576292,
+        0.7035905007117743,
+        0.9769871743836009,
+        1.0
+      ]
+    ],
+    "per_stream_stats": [
+      {
+        "stream": 0,
+        "l2_norm": 51.78223327026863,
+        "mean": 1.0163630687042313,
+        "std": 0.12013950898960961,
+        "min": 0.0234375,
+        "max": 1.37109375
+      },
+      {
+        "stream": 1,
+        "l2_norm": 18.62108295649221,
+        "mean": 0.2643428802490234,
+        "std": 0.2561164291755346,
+        "min": -0.1328125,
+        "max": 0.97021484375
+      },
+      {
+        "stream": 2,
+        "l2_norm": 38.25752789617434,
+        "mean": 0.7457190096378327,
+        "std": 0.12507211973170101,
+        "min": 0.015625,
+        "max": 1.18359375
+      },
+      {
+        "stream": 3,
+        "l2_norm": 33.84365797727323,
+        "mean": 0.6601567178964615,
+        "std": 0.10778153205729657,
+        "min": -0.0234375,
+        "max": 1.365234375
+      }
+    ],
+    "gain_warp_M_full_rank": 8,
+    "gain_warp_M_singular_values": [
+      1.4610594262275105,
+      1.4508624964554095,
+      0.2615697538057966,
+      0.245361961610532,
+      0.14343811665522402,
+      0.12032393697695326,
+      0.10220453526447575,
+      0.09768584230354631
+    ],
+    "gain_warp_M_cumulative_energy_frac": [
+      0.48259589414380827,
+      0.9584790917255955,
+      0.9739466908851149,
+      0.9875568227120709,
+      0.9922081511863342,
+      0.9954811958272073,
+      0.9978426971718412,
+      1.0
+    ],
+    "gain_warp_M_condition_number": 14.956716262807609
+  },
+  "placebo_identity_test": {
+    "bit_exact": true,
+    "num_mtp_tensors": 29
+  },
+  "o_proj_left_tests": {
+    "alpha_1_0": {
+      "alpha": 1.0,
+      "leakage_ratio": 0.002275902714449192,
+      "perp_rel_err": 0.0016344341097860658,
+      "rel_delta": 0.02746468065443731
+    },
+    "alpha_test": {
+      "alpha": 1.75,
+      "in_span_rel_err": 0.0024758905947361728,
+      "perp_rel_err": 0.0016432440606144714,
+      "rel_delta": 0.04805750074261622
+    }
+  },
+  "mtp_feedback_gain_warp_tests_beta1": {
+    "unwarped_r2": {
+      "use_gain_warp": false,
+      "rank_used": 2,
+      "full_rank": 2,
+      "truncated": false,
+      "diff_orig": 6.006216526031494,
+      "diff_after": 1.5266300439834595,
+      "leakage_ratio": 0.25417499308706315,
+      "attenuation_pct": 74.58250069129369,
+      "fc_hidden_rel_delta": 0.02799749811341434
+    },
+    "gain_warped_r2": {
+      "use_gain_warp": true,
+      "rank_used": 2,
+      "full_rank": 8,
+      "truncated": true,
+      "diff_orig": 6.006216526031494,
+      "diff_after": 1.4314961433410645,
+      "leakage_ratio": 0.23833575382053387,
+      "attenuation_pct": 76.16642461794662,
+      "fc_hidden_rel_delta": 0.027674348415162447,
+      "gain_warp_energy_captured": 0.9584790917255955
+    },
+    "gain_warped_r4": {
+      "use_gain_warp": true,
+      "rank_used": 4,
+      "full_rank": 8,
+      "truncated": true,
+      "diff_orig": 6.006216526031494,
+      "diff_after": 0.5939204692840576,
+      "leakage_ratio": 0.0988842920847012,
+      "attenuation_pct": 90.11157079152989,
+      "fc_hidden_rel_delta": 0.03899839891707926,
+      "gain_warp_energy_captured": 0.9875568227120709
+    },
+    "gain_warped_r6": {
+      "use_gain_warp": true,
+      "rank_used": 6,
+      "full_rank": 8,
+      "truncated": true,
+      "diff_orig": 6.006216526031494,
+      "diff_after": 0.350254088640213,
+      "leakage_ratio": 0.05831526171628672,
+      "attenuation_pct": 94.16847382837132,
+      "fc_hidden_rel_delta": 0.04647804482809867,
+      "gain_warp_energy_captured": 0.9954811958272073
+    },
+    "gain_warped_r8_exact_4stream": {
+      "use_gain_warp": true,
+      "rank_used": 8,
+      "full_rank": 8,
+      "truncated": false,
+      "diff_orig": 6.006216526031494,
+      "diff_after": 0.010340698063373566,
+      "leakage_ratio": 0.001721665880435051,
+      "attenuation_pct": 99.82783341195649,
+      "fc_hidden_rel_delta": 0.05232497020200611
+    }
+  },
+  "on_span_beta_sweep": [
+    {
+      "label": "untouched_beta0",
+      "beta_in": 0.0,
+      "alpha_test": 1.75,
+      "theoretical_gain": -0.75,
+      "linear_bf16_signed_gain": -0.7499999471609137,
+      "linear_bf16_rel_err": 3.586112052973936e-07,
+      "mtp_feedback_signed_gain": -0.7500509981826909,
+      "mtp_feedback_norm_ratio": 0.7500468603040549,
+      "fc_hidden_rel_delta": 0.0
+    },
+    {
+      "label": "annihilate_beta1",
+      "beta_in": 1.0,
+      "alpha_test": 1.75,
+      "theoretical_gain": -0.0,
+      "linear_bf16_signed_gain": -0.0002962830507329468,
+      "linear_bf16_rel_err": 0.0012911480398027358,
+      "mtp_feedback_signed_gain": -0.0002962878400424967,
+      "mtp_feedback_norm_ratio": 0.0012913163186185892,
+      "fc_hidden_rel_delta": 0.05232497020200611
+    },
+    {
+      "label": "reflect_beta_alpha",
+      "beta_in": 1.75,
+      "alpha_test": 1.75,
+      "theoretical_gain": 0.5625,
+      "linear_bf16_signed_gain": 0.5624081920874102,
+      "linear_bf16_rel_err": 0.0013037247086714065,
+      "mtp_feedback_signed_gain": 0.5624465813058673,
+      "mtp_feedback_norm_ratio": 0.5624450765877188,
+      "fc_hidden_rel_delta": 0.09156779297877787
+    },
+    {
+      "label": "exact_inverse_alpha_over_alpha_minus_1",
+      "beta_in": 2.3333333333333335,
+      "alpha_test": 1.75,
+      "theoretical_gain": 1.0,
+      "linear_bf16_signed_gain": 0.999958574156276,
+      "linear_bf16_rel_err": 0.0012858704551078212,
+      "mtp_feedback_signed_gain": 1.0000266866950722,
+      "mtp_feedback_norm_ratio": 1.0000233408375978,
+      "fc_hidden_rel_delta": 0.12207904352079957
+    }
+  ]
+}
