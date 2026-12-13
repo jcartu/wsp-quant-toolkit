@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ferrari-header.png" width="100%" alt="WSP Quant Toolkit: Localized Spectral Edit Maps and MTP Diff Transport"></p>
+
 # WSP Open-Source Toolkit: Quantized Checkpoint Edit Mapping & 4-Stream MTP Diff Transport
 
 Standalone, CPU-only Python library and CLI tools for:
